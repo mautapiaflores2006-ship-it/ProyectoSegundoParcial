@@ -1,0 +1,1 @@
+-keep class com.upb.explorador.data.remote.** { *; }

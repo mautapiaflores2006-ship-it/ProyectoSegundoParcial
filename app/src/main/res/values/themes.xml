@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.Explorador" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
